@@ -1,8 +1,18 @@
 **Zweck**: Kyélà nativ (ohne Docker und ohne Root) auf einem Uberspace installieren.
 
-# Manuelle Installation
-Voraussetzungen: PHP, MySQL, Apache. Alles da.
+# Voraussetzungen
+Lauffäiges PHP, MySQL und Apache. Gibt es bei Uberspace alles.
 
+# Automatische Installation
+Das ganze in ein Script gepackt. Das bei Bedarf als automatische Installation durch läuft.
+```
+curl -o curl -LsS https://gist.githubusercontent.com/NoodleBB/17b33f8e38ee80d967af7218b680a100/raw/5ffd6ac72d81fc6d5b5c7a637093670940069475/install_kyela.sh
+chmod +x install_kyela.sh
+# Ggfs. Port am Ende anpassen
+./install_kyela.sh
+```
+
+# Manuelle Installation
 ## Basis Installation
 Wechsel ins Heimverzeichnis. Composer and Symfony installieren.
 ```
