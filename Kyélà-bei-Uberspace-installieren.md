@@ -61,6 +61,7 @@ app/console assetic:dump
 
 Die Verbindungsdaten für die Datenbank eintragen `app/config/parameters.yml`
 ```
+cat ~/.my.cnf
 nano app/config/parameters.yml
 ```
 
