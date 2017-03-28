@@ -59,18 +59,11 @@ Die Assets dumpen
 app/console assetic:dump
 ```
 
-Die Verbindungsdaten für die Datenbank eintragen `app/config/parameters.yml`
+Die Verbindungsdaten für die MySQL Datenbank eintragen `app/config/parameters.yml`
 ```
-cat ~/.my.cnf
-nano app/config/parameters.yml
-```
+eval $(grep "^port=" ~/.my.cnf); eval $(grep "^user=" ~/.my.cnf); eval $(grep "^password=" ~/.my.cnf)
 
-```
-    database_host: 127.0.0.1
-    database_port: YOUR_PORT
-    database_name: symfony
-    database_user: YOUR_USER
-    database_password: YOUR_PASSWORD
+sed -i -e "s#database_port: null#database_port: ${port}#" -e "s#database_name: symfony#database_name: ${user}_kyela#" -e "s#database_user: root#database_user: ${user}#" -e "s#database_password: null#database_password: ${password}#" app/config/parameters.yml
 ```
 
 ## Beispiel Laden
