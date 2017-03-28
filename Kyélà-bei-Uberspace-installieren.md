@@ -61,8 +61,7 @@ app/console assetic:dump
 
 Die Verbindungsdaten für die MySQL Datenbank eintragen `app/config/parameters.yml`
 ```
-eval $(grep "^port=" ~/.my.cnf) && eval $(grep "^user=" ~/.my.cnf) && eval $(grep "^password=" ~/.my.cnf)
-sed -i -e "s#database_port: null#database_port: ${port}#" -e "s#database_name: symfony#database_name: ${user}_kyela#" -e "s#database_user: root#database_user: ${user}#" -e "s#database_password: null#database_password: ${password}#" app/config/parameters.yml
+eval $(grep -A 5 "\[client\]" ~/.my.cnf | grep "^port=") && eval $(grep -A 5 "\[client\]" ~/.my.cnf | grep "^user=") && eval $(grep -A 5 "\[client\]" ~/.my.cnf | grep "^password=") && sed -i -e "s#database_port: null#database_port: ${port}#" -e "s#database_name: symfony#database_name: ${user}_kyela#" -e "s#database_user: root#database_user: ${user}#" -e "s#database_password: null#database_password: ${password}#" app/config/parameters.yml
 ```
 
 ## Beispiel Laden
