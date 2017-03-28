@@ -110,6 +110,14 @@ Stoppe den App Server der auf dem anderen Port horcht
 php app/console server:stop 127.0.0.1:61234
 ```
 
+# Uninstall Kyélà
+Stoppe App Server, dann lösche Datenbank. Lösche App Verzeichnis. Entferne symphony und composer.
+```
+cd ~/kyela/ && app/console doctrine:database:drop --force
+cd ~ && rm -rf kyela/
+rm ~/bin/symfony
+rm ~/bin/composer
+```
 
 -----
 Fortsetzung folgt...
