@@ -64,6 +64,11 @@ Die Verbindungsdaten für die MySQL Datenbank eintragen `app/config/parameters.y
 eval $(grep -A 5 "\[client\]" ~/.my.cnf | grep "^port=") && eval $(grep -A 5 "\[client\]" ~/.my.cnf | grep "^user=") && eval $(grep -A 5 "\[client\]" ~/.my.cnf | grep "^password=") && sed -i -e "s#database_port: null#database_port: ${port}#" -e "s#database_name: symfony#database_name: ${user}_kyela#" -e "s#database_user: root#database_user: ${user}#" -e "s#database_password: null#database_password: ${password}#" app/config/parameters.yml
 ```
 
+Erzeuge Datenbank
+```
+app/console doctrine:database:create
+```
+
 ## Beispiel Laden
 Fixtures stehen mit den geladenen Beispielen (Konzert und Picknick) zur Verfügung.
 
