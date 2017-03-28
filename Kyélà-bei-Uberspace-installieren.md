@@ -1,6 +1,6 @@
 **Zweck**: Kyélà nativ (ohne Docker und ohne Root) auf einem Uberspace installieren.
 
-# Installation
+# Manuelle Installation
 Voraussetzungen: PHP, MySQL, Apache. Alles da.
 
 ## Basis Installation
