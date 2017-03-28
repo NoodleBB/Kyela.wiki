@@ -1,17 +1,17 @@
 **Zweck**: Kyélà nativ auf einem Uberspace installieren.
 
 # Installation
-Benötigt: PHP, MySQL, Apache. Alles da.
+Voraussetzungen: PHP, MySQL, Apache. Alles da.
 
-## Basic install
-Wechsel ins das Heimverzeichnis. Composer and Symfony installieren.
+## Basis Installation
+Wechsel ins Heimverzeichnis. Composer and Symfony installieren.
 ```
 cd ~
 curl -LsS https://getcomposer.org/installer | php -- --install-dir=$HOME/bin --filename=composer
 curl -LsS https://symfony.com/installer -o $HOME/bin/symfony && chmod a+x $HOME/bin/symfony
 ```
 
-Leeres Symphony Projekt für Kyélà erstellen, zum App Verzeichnis wechseln und "_web components_" der Konfig hinzufügen.
+Neues Symphony Projekt für Kyélà erstellen. Zum App Verzeichnis wechseln und "_web components_" der Konfig hinzufügen.
 ```
 symfony new kyela 2.8
 cd kyela
